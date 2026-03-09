@@ -8,26 +8,26 @@ graph TD;
     WS("Controller-embedded WebServer");
 
     subgraph Sensors
-    IO1(["Pressure Sensors"]);
-    IO2(["Pulse Counters (RPM)"]);
-    IO3(["K-type Thermo-sensors"]);
+    IO1(["Pressure-sensors"]);
+    IO2(["RPM-sensors"]);
+    IO3(["Thermo-sensors (TC K-type)"]);
     end
     subgraph In/Out
     IO4(["Digital IN"]);
     IO5(["Digital OUT"]);
     end
 
-    IO1-->Ctrl;
-    IO2-->Ctrl;
-    IO3-->Ctrl;
-    IO4-->Ctrl;
-    IO5---Ctrl;
+    IO1-->|"ADC"|Ctrl;
+    IO2-->|"PCNT (Pulse Counter)"|Ctrl;
+    IO3<-->|"I2C/SPI"|Ctrl;
+    IO4-->|"IO"|Ctrl;
+    IO5---|"IO"|Ctrl;
 
     subgraph Controller
     Ctrl<-->SD;
-    Ctrl<-->WS;
+    Ctrl<-.->WS;
     end
 
-    Ctrl--->|"WiFi/BT/Cellular/'ESP-NOW'"|Cli;
+    Ctrl<--->|"WiFi/BT/Cellular/'ESP-NOW'"|Cli;
     style WS stroke-dasharray: 10 10;
 ```
