@@ -1,1 +1,3 @@
-Welcome to the TractorLogger wiki!
+# Welcome to the TractorLogger wiki! 🚜 
+
+Browse the pages for more info 🔍 
