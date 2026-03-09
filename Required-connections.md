@@ -80,14 +80,14 @@ DI | Digital Input-8
 DO | Digital Output-1
 DO | Digital Output-2
 DO | Digital Output-3
-SPI-BUS | K-type Thermocouple-1
-SPI-BUS | K-type Thermocouple-2
-SPI-BUS | K-type Thermocouple-3
-SPI-BUS | K-type Thermocouple-4
-SPI-BUS | K-type Thermocouple-5
-SPI-BUS | K-type Thermocouple-6
-SPI-BUS | K-type Thermocouple-7
-SPI-BUS | K-type Thermocouple-8
+Serial | K-type Thermocouple-1
+Serial | K-type Thermocouple-2
+Serial | K-type Thermocouple-3
+Serial | K-type Thermocouple-4
+Serial | K-type Thermocouple-5
+Serial | K-type Thermocouple-6
+Serial | K-type Thermocouple-7
+Serial | K-type Thermocouple-8
 
 
 
