@@ -6,12 +6,14 @@ graph TD;
     Cli("Client (Mobile Device)");
     SD[("Storage (SD-Card)")]
     WS("Controller-embedded WebServer");
+    style WS stroke-dasharray: 10 10;
 
     subgraph Sensors
     IO1(["Pressure-sensors"]);
     IO2(["RPM-sensors"]);
     IO3(["Thermo-sensors (TC K-type)"]);
     end
+    
     subgraph In/Out
     IO4(["Digital IN"]);
     IO5(["Digital OUT"]);
@@ -29,5 +31,5 @@ graph TD;
     end
 
     Ctrl<--->|"WiFi/BT/Cellular/'ESP-NOW'"|Cli;
-    style WS stroke-dasharray: 10 10;
+
 ```
