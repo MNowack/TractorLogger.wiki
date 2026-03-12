@@ -55,41 +55,42 @@ td
 <body link="#467886" vlink="#96607D">
 
 
-SensorInterface | Descr.
--- | --
-ADC | Trykføler-1
-ADC | Trykføler-2
-ADC | Trykføler-3
-ADC | Trykføler-4
-ADC | Trykføler-5
-ADC | Trykføler-6
-ADC | Trykføler-7
-ADC | Trykføler-8
-ADC | PTC100?
-ADC | PTC100?
-PWM | RPM 8kHz (125µs)
-PWM | RPM 15-120Hz
-DI | Digital Input-1
-DI | Digital Input-2
-DI | Digital Input-3
-DI | Digital Input-4
-DI | Digital Input-5
-DI | Digital Input-6
-DI | Digital Input-7
-DI | Digital Input-8
-DO | Digital Output-1
-DO | Digital Output-2
-DO | Digital Output-3
-Serial | K-type Thermocouple-1
-Serial | K-type Thermocouple-2
-Serial | K-type Thermocouple-3
-Serial | K-type Thermocouple-4
-Serial | K-type Thermocouple-5
-Serial | K-type Thermocouple-6
-Serial | K-type Thermocouple-7
-Serial | K-type Thermocouple-8
-
-
+SensorInterface | Description | Example | Value | Signal | Questions
+-- | -- | -- | -- | -- | --
+ADC | Trykføler-01 | Turbo manif.| 0-10bar | 0-5V ??? | Ønsket sensor?
+ADC | Trykføler-02 | Turbo, diff.| 0-1bar  | 4-20mA ??? | Ønsket sensor?
+ADC | Trykføler-03 | Udstd. for  | 0-10bar | 0-5V ??? | Ønsket sensor?
+ADC | Trykføler-04 | Udstd. bag  | 0-10bar | 0-5V ??? | Ønsket sensor?
+ADC | Trykføler-05 | Olie: lejer | 0-10bar | 0-5V ??? | Ønsket sensor?
+ADC | Trykføler-06 | Olie: stemp.| 0-10bar | 0-5V ??? | Ønsket sensor?
+ADC | Trykføler-07
+ADC | Trykføler-08
+ADC | PT100? | Vand, luft, etc | 0-120C | Ohm | Hvad ønskes ohm/K-type?
+ADC | PT100? | Olie, topstykke | 0-150C | Ohm | Hvad ønskes ohm/K-type?
+PWM | RPM 8kHz (125µs) | Startkrans     | MPU      | 7kHz (129T@3250rpm)           | Tæller pulser?
+PWM | RPM 100-1500Hz   | Generator W    | MPU/Hall | 1027Hz (12pol,3250rpm,ø200/63)| Tæller pulser?
+PWM | RPM 15-120Hz     | Remskive 1p/2p | Hall     | 54/108 Hz@3250rpm             | Måler tid mellem pulser?
+DI | Digital Input-01 | Vandpumpe   | BOOL | 
+DI | Digital Input-02 | Luftkøling  | BOOL | 
+DI | Digital Input-03 | Oliekøling  | BOOL | 
+DI | Digital Input-04 | Motor kører | BOOL | Generator D+
+DI | Digital Input-05
+DI | Digital Input-06
+DI | Digital Input-07
+DI | Digital Input-08
+DO | Digital Output-01 | Status OK | BOOL | Watchdog
+DO | Digital Output-02 | Logging   | BOOL | Log i gang
+DO | Digital Output-03
+Serial | K-type Thermocouple-01 | Udst, For      | 0-1300C | Type K
+Serial | K-type Thermocouple-02 | Udst, Bag      | 0-1300C | Type K
+Serial | K-type Thermocouple-03 | IC, Før        | 0-400C | Type K | Ønskes måske ohm-sensor i stedet?
+Serial | K-type Thermocouple-04 | IC, Efter      | 0-400C | Type K | Ønskes måske ohm-sensor i stedet?
+Serial | K-type Thermocouple-05 | Vand, Top      | 0-400C | Type K | Ønskes måske ohm-sensor i stedet?
+Serial | K-type Thermocouple-06 | Vand, Midt     | 0-400C | Type K | Ønskes måske ohm-sensor i stedet?
+Serial | K-type Thermocouple-07 | Vand, Bund     | 0-400C | Type K | Ønskes måske ohm-sensor i stedet?
+Serial | K-type Thermocouple-08 | Olie, Stempler | 0-400C | Type K | Ønskes måske ohm-sensor i stedet?
+Serial | K-type Thermocouple-09 | Oliekøl, Før   | 0-400C | Type K | Ønskes måske ohm-sensor i stedet?
+Serial | K-type Thermocouple-10 | Oliekøl, Efter | 0-400C | Type K | Ønskes måske ohm-sensor i stedet?
 
 </body>
 
